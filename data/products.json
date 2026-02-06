@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "T-Shirt",
+    "price": 20,
+    "categoryId": 7,
+    "description": "A comfortable cotton t-shirt"
+  },
+  {
+    "id": 2,
+    "title": "MacBook Pro",
+    "price": 1200,
+    "categoryId": 8,
+    "description": "High performance laptop"
+  },
+  {
+    "id": 3,
+    "title": "Office Chair",
+    "price": 150,
+    "categoryId": 9,
+    "description": "Ergonomic chair for work"
+  },
+  {
+    "id": 4,
+    "title": "Running Shoes",
+    "price": 80,
+    "categoryId": 10,
+    "description": "Lightweight shoes for running"
+  },
+  {
+    "id": 5,
+    "title": "Random Item",
+    "price": 10,
+    "categoryId": 11,
+    "description": "Something miscellaneous"
+  }
+]
